@@ -1,0 +1,36 @@
+asset_id,asset_name,sensitivity,reg_criticality,system,owner_team,reason_hint
+DA-001,customers.identity,4.9,4.8,Oracle,kyc,"TC kimlik, ad-soyad, doğum tarihi — KVKK Madde 6 kapsamı"
+DA-002,msisdn_mapping.subscribers,4.7,4.5,Hive,network_ops,Abone numarası ↔ kimlik eşleşmesi — BTK izleme zorunluluğu
+DA-003,transactions.payments,4.5,4.9,PostgreSQL,fintech,"Ödeme tutarı, IBAN, kart son-4 — PCI-DSS kapsam içi"
+DA-004,kyc_documents.store,5.0,5.0,S3/Parquet,compliance,"Pasaport, kimlik tarama görüntüleri — en yüksek KVKK hassasiyeti"
+DA-005,chargeback_records.disputes,4.2,4.7,PostgreSQL,fintech,İtiraz kayıtları kart numarası içerir — BDDK raporlama yükümlülüğü
+DA-006,device_location.events,4.6,3.9,Kafka,network_ops,"Anlık konum verisi — KVKK özel nitelikli, BTK denetim kapsamı"
+DA-007,credit_score.profiles,4.8,5.0,Databricks,risk,Kredi skoru finansal karar verir — BDDK & KVKK çift yükümlülük
+DA-008,fraud_signals.realtime,4.3,4.6,Spark,fraud,Anlık dolandırıcılık sinyalleri — yanlış etiket hukuki risk
+DA-009,call_detail_records.raw,4.4,4.2,Hive,network_ops,CDR verisi arama içeriği meta-verisi — BTK 5651 kapsamı
+DA-010,aml_watchlist.matches,4.9,5.0,Oracle,compliance,Kara liste eşleşmesi — FATF & MASAK yasal zorunluluk
+DA-011,sim_swap.audit_log,3.8,4.3,PostgreSQL,security,SIM değişim logları kimlik doğrulama zafiyetini gösterir
+DA-012,roaming_sessions.events,3.5,3.2,Hive,network_ops,Yurt dışı konum bilgisi — GDPR çapraz sınır transfer riski
+DA-013,wallet_balances.snapshot,4.1,4.4,PostgreSQL,fintech,Dijital cüzdan bakiyesi — BDDK e-para kuruluşu yükümlülüğü
+DA-014,biometric_auth.logs,4.8,4.7,Databricks,security,Parmak izi/yüz tanıma logu — KVKK biyometrik veri en hassas sınıf
+DA-015,subscriber_tariffs.active,1.2,1.0,PostgreSQL,bi,"Aktif tarife listesi — genel kamu bilgisi, risk düşük"
+DA-016,network_qos.metrics,1.5,1.2,Prometheus,network_ops,"Ağ kalite metrikleri — teknik operasyonel, kişisel veri yok"
+DA-017,invoice_history.customers,3.9,3.7,Oracle,billing,Fatura geçmişi tutar + adres içerir — finansal kayıt tutma
+DA-018,credit_card_tokens.vault,4.7,5.0,HSM/Oracle,fintech,"Token kasası — PCI-DSS SAQ-D, düz metin kart verisi bulunmamalı"
+DA-019,iban_registry.accounts,4.3,4.6,PostgreSQL,fintech,IBAN-kimlik eşleşmesi — BDDK hesap açma KYC kaydı
+DA-020,device_fingerprint.profiles,3.6,3.1,Spark,fraud,Cihaz parmak izi — dolaylı kimlik çıkarımı mümkün
+DA-021,consent_management.records,4.0,4.5,PostgreSQL,compliance,"KVKK açık rıza kayıtları — ispat yükümlülüğü, silinmemeli"
+DA-022,data_breach.incidents,3.7,4.8,S3/Parquet,security,"İhlal kayıtları — KVKK 72 saat bildirim, Kurul denetim belgesi"
+DA-023,prepaid_topup.transactions,3.4,3.6,Kafka,billing,Ön ödemeli yükleme geçmişi — kısmi finansal iz
+DA-024,employee_access.audit,3.2,3.8,Splunk,security,Çalışan erişim denetim logu — iç usulsüzlük tespiti için kritik
+DA-025,number_portability.requests,2.8,3.0,Oracle,network_ops,"Hat taşıma talepleri — BTK bildirim, kişisel veri sınırlı"
+DA-026,marketing_segments.profiles,3.0,2.5,Databricks,bi,Pazarlama segmenti — çıkarım yoluyla hassas kategori riski
+DA-027,api_gateway.access_logs,2.5,2.8,Elasticsearch,platform,"API erişim logları — token/IP içerir, saldırı analizi için değerli"
+DA-028,pep_screening.results,4.6,5.0,Oracle,compliance,"Siyasi açıdan nüfuzlu kişi tarama — FATF R.12, MASAK zorunluluğu"
+DA-029,tower_location.mapping,2.3,2.0,Hive,network_ops,"Baz istasyonu konumu — toplu veri, bireysel konum yok"
+DA-030,financial_statements.reports,3.1,4.2,S3/Parquet,fintech,Finansal tablolar — BDDK kamuya açıklama yükümlülüğü
+DA-031,voice_biometric.models,4.7,4.5,Databricks,security,"Ses biyometrik modeli — KVKK biyometrik işleme, rıza zorunlu"
+DA-032,churn_prediction.scores,2.6,2.2,Spark,bi,"Kayıp tahmin skoru — dolaylı kişisel profil, düşük-orta risk"
+DA-033,blacklist_numbers.registry,3.3,3.9,PostgreSQL,compliance,Engelli numara listesi — hukuki dayanak ve saklama süresi belirsiz
+DA-034,real_time_payments.stream,4.4,4.8,Kafka,fintech,"Anlık ödeme akışı — PCI-DSS kapsam içi, şifreleme doğrulanmalı"
+DA-035,subscriber_location.history,4.5,4.1,Hive,network_ops,"Geçmiş konum zinciri — hareket profili çıkarımı, KVKK hassas"
