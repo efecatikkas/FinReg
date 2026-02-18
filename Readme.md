@@ -2,6 +2,8 @@
 
 ## Proje Özeti
 
+Bu proje, telekom ve fintech sektörlerinde regülasyon uyumunun yalnızca dokümantasyon değil, ölçülebilir bir veri analitiği problemi olduğunu göstermeyi amaçlayan çalışan bir MVP prototiptir.
+
 FinReg Insight, telekom ve fintech şirketlerinde artan veri hacmi ve regülasyon yükünü yönetebilmek amacıyla geliştirilmiş bir Büyük Veri tabanlı regülasyon etki skorlama prototipidir.
 
 Bu MVP, müşteri verisini doğrudan analiz etmek yerine yalnızca meta-veri (data catalog bilgileri, veri varlıkları) ve SQL erişim loglarını kullanarak veri varlıkları için risk skoru üretir. Böylece hem KVKK uyumlu hem de ölçeklenebilir bir yaklaşım sunar.
@@ -67,6 +69,8 @@ Score =
 ```
 
 Bu yaklaşım basit fakat açıklanabilir bir risk modeli sunar.
+
+Model, basit ve açıklanabilir (explainable) bir yaklaşım üzerine kurulmuştur. Amaç, kara kutu bir yapay zekâ modeli yerine denetlenebilir ve yorumlanabilir bir risk çerçevesi sunmaktır.
 
 ---
 
@@ -149,6 +153,8 @@ FinReg Insight MVP, regülasyon uyumunu veri odaklı bir metrik sistemine dönü
 
 Telekom ve fintech sektörlerinde regülasyon yönetiminin yalnızca dokümantasyon değil, analitik bir problem olduğunu göstermektedir.
 
+FinReg Insight, veri yönetişimi ile regülasyon yönetimi arasında analitik bir köprü kurmayı hedeflemektedir.
+
 ---
 
 ## Çalışan Pipeline Çıktısı
@@ -201,3 +207,5 @@ ADIM 4/4  Çıktılar yazılıyor …
 
   ✅  Pipeline tamamlandı.
 ```
+
+Bu çıktı, sistemin yalnızca veri varlıklarını listelemekle kalmayıp, risk dağılımını kategorize ederek karar vericilere önceliklendirilmiş bir aksiyon listesi sunduğunu göstermektedir.
