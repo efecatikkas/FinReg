@@ -132,6 +132,9 @@ Amaç; regülasyon etki skorlama yaklaşımını kavramsal olarak gösterebilmek
 * Gerçek veri tabanı entegrasyonu yoktur
 * Gerçek zamanlı akış işleme bulunmamaktadır
 * Regülasyon metinleri otomatik parse edilmemektedir
+* Sistem mimarisi ve MVP → ürün yol haritası: `ARCHITECTURE.md`
+
+Bu MVP versiyonu, regülasyon metin eşleştirme modülünün çekirdek risk skorlama motorunu göstermektedir. Regülasyon-özel eşleştirme katmanı bir sonraki geliştirme fazında entegre edilecektir.
 
 Bu prototip, üretim ortamına geçmeden önce yapılacak geliştirmeler için temel bir çerçeve sunmaktadır.
 
